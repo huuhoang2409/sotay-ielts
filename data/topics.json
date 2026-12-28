@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28",
+  "appTitle": "Sổ Tay Từ Vựng IELTS",
+  "defaultGoal": "Mục tiêu IELTS A1 → A1+",
+  "topics": [
+    {
+      "id": "changing-plans",
+      "name": "Changing Plans",
+      "subtitle": "Thay đổi kế hoạch • 2 Bộ Tài Liệu 7 Ngày",
+      "level": "A1 → A1+",
+      "icon": "calendar",
+      "color": "#D9D5F7",
+      "accent": "#5B47B8",
+      "file": "data/topics/changing-plans.json",
+      "updatedAt": "2026-12-28"
+    }
+  ]
+}
